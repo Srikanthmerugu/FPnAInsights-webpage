@@ -1,0 +1,26 @@
+[
+  {
+    "title": "How do I get started with FPnAInsights?",
+    "desc": "Getting started is simple: 1) Schedule a demo with our team, 2) Choose your subscription plan, 3) Complete onboarding with our implementation specialists, and 4) Start using your AI-powered financial dashboard. Most customers are fully operational within 2 weeks."
+  },
+  {
+    "title": "How does FPnAInsights ensure financial data security?",
+    "desc": "We use bank-grade 256-bit encryption for all data in transit and at rest. Our platform is SOC 2 Type II compliant and features role-based access controls, multi-factor authentication, and optional client-specific encryption keys for Enterprise customers."
+  },
+  {
+    "title": "What financial systems can FPnAInsights integrate with?",
+    "desc": "Our platform integrates with all major ERP systems (NetSuite, SAP, Oracle), accounting software (QuickBooks, Xero), and can process Excel/CSV uploads. We also offer API connections for custom integrations with proprietary systems."
+  },
+  {
+    "title": "Can FPnAInsights replace our existing FP&A team?",
+    "desc": "FPnAInsights is designed to augment your finance team, not replace it. Our AI handles data processing and generates insights, freeing your team to focus on strategic decision-making. Most customers report a 60-70% reduction in manual reporting time."
+  },
+  {
+    "title": "What makes FPnAInsights different from traditional BI tools?",
+    "desc": "Unlike static BI tools, FPnAInsights offers: 1) AI-driven predictive forecasting, 2) Natural language query capabilities, 3) Automated anomaly detection, and 4) Dynamic scenario modeling - all updated in real-time without manual configuration."
+  },
+  {
+    "title": "How accurate are FPnAInsights's financial forecasts?",
+    "desc": "Our AI models typically achieve 92-96% forecast accuracy after 3 months of data processing. Accuracy improves over time as the system learns your business patterns. Enterprise plans include ML driver-based forecasting for even greater precision."
+  }
+]
