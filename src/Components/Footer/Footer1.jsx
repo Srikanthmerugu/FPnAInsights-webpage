@@ -96,7 +96,7 @@ const Footer1 = () => {
 
                 <div className="space40"></div>
             </div>
- 
+  
             {/* Copyright Section */}
             <div className="copyright-area" style={{ backgroundColor: '#e9ecef', padding: '0px 0' }}>
                 <div className="container">
